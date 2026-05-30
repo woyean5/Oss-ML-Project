@@ -17,7 +17,7 @@ data = load_breast_cancer()
 X_train, X_test, y_train, y_test = train_test_split(data.data, data.target, test_size=0.2, random_state=42)
 
 # 2. 모델 학습
-model = RandomForestClassifier(n_estimators=100)
+model = RandomForestClassifier(n_estimators=200)
 model.fit(X_train, y_train)
 
 # 3. 예측 및 정확도 출력
